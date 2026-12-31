@@ -2,6 +2,9 @@ name: Custom SideStore IPA
 
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - fix-20970
 
 jobs:
   build:
